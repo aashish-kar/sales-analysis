@@ -1,0 +1,31 @@
+{
+  "cleaning": {
+    "original_rows": 5000,
+    "cleaned_rows": 5000,
+    "invalid_dates_removed": 0,
+    "missing_product_names_filled": 1,
+    "numeric_missing_before": 0,
+    "numeric_missing_after": 0,
+    "duplicate_rows": 0,
+    "duplicate_order_ids": 0,
+    "outlier_counts_zscore_gt_3": {
+      "Quantity Sold": 0,
+      "Unit Price": 0,
+      "Discount (%)": 0,
+      "Total Sales": 31,
+      "Profit Margin": 31
+    },
+    "date_min": "2019-01-01",
+    "date_max": "2024-12-31"
+  },
+  "forecast": {
+    "model": "Holt-Winters additive trend + additive 12-month seasonality",
+    "backtest_period": "2024-01-01 to 2024-12-01",
+    "MAE": 10452.090660773194,
+    "RMSE": 14449.35286008583,
+    "MAPE_percent": 15.289746487438501,
+    "residual_std": 12446.881423863933,
+    "forecast_total_2025": 971426.2848958035,
+    "forecast_average_monthly_2025": 80952.19040798362
+  }
+}
